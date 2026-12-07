@@ -1,0 +1,15 @@
+{
+  "name": "line-booking-bot-starter",
+  "version": "1.0.0",
+  "description": "Lightweight Node.js LINE Messaging API 24H booking webhook server with HMAC-SHA256 verification and Flex Message receipts.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
